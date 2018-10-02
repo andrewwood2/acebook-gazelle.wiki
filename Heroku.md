@@ -41,7 +41,6 @@ heroku git:remote -a damp-beyond-18538
 ```
 Run the migrations:
 ```
-heroku run rake db:create
 heroku run rake db:migrate
 ```
 Then run:
