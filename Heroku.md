@@ -39,6 +39,11 @@ Ensure your heroku remote is set up to the correct destination:
 ```
 heroku git:remote -a damp-beyond-18538
 ```
+Run the migrations:
+```
+heroku run rake db:create
+heroku run rake db:migrate
+```
 Then run:
 ```
 git push heroku master
