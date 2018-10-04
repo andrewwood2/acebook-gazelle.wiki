@@ -7,9 +7,11 @@ Start react server using npm start
 What does create-react install? A folder structure and dependencies
 
 JSX:
+`
 JSX produces React “elements” eg:
 const name = 'Aneel';
 const element = <h1>Hello, {name}</h1>; // curly braces not str interpolation
+`
 
 You can put any valid JavaScript expression inside the curly braces in JSX, even function calls
 
