@@ -127,15 +127,19 @@ A class component must include render(), and the return can only return one pare
 As a wrap up, let’s compare a simple component with a class component:
 
 Simple Component:
+```
 const SimpleComponent = () => { 
     return <div>Example</div>;
 }
+```
 Class Component:
+```
 class ClassComponent extends Component {
     render() {
         return <div>Example</div>;
     }
 }
+```
 
 ## State:
 You should always use keys when making lists in React, as they help identify each list item
