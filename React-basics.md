@@ -1,14 +1,14 @@
 To set up create-react-app, run the following code in your terminal, one directory up from where you want the project to live. Make sure you have 5.2 or higher in Node.js.
-
+`
 $ create-react-app project-name
-
+`
 Start react server using npm start
 
 What does create-react install? A folder structure and dependencies
 
-JSX:
-`
+## JSX:
 JSX produces React “elements” eg:
+`
 const name = 'Aneel';
 const element = <h1>Hello, {name}</h1>; // curly braces not str interpolation
 `
