@@ -21,6 +21,7 @@ Process now depends on whether you are the owner or a heroku collaborator.
 If owner  
 ```
 heroku create
+git push heroku master
 ```
 If collaborator get yourself added to the heroku app by the owner and then, in the local repo directory   
 ```
